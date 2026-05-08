@@ -1,0 +1,17 @@
+[[plugin.deps]]
+use = "yazi-rs/plugins:full-border"
+rev = "4ffa48f"
+hash = "eff8ff12fa4e5f035a10d8aeeb4c258d"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:no-status"
+rev = "4ffa48f"
+hash = "3e023d31f29201efdac2a6ae35fedb78"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:smart-filter"
+rev = "4ffa48f"
+hash = "c887903a63a2ff520081b6d90a4b3392"
+
+[flavor]
+deps = []

@@ -1,0 +1,5 @@
+[mgr]
+ratio = [0, 2, 6]
+
+[preview]
+wrap = "yes"
