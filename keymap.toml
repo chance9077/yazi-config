@@ -2,3 +2,8 @@
 on   = "F"
 run  = "plugin smart-filter"
 desc = "Smart filter"
+
+[[mgr.prepend_keymap]]
+on   = ["g", "d", "o", "c"]
+run  = "cd ~/Documents"
+desc = "Go to Documents"
